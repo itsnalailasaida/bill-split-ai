@@ -1,0 +1,8 @@
+streamlit
+easyocr
+pandas
+pillow
+numpy
+pytesseract
+torch
+torchvision
